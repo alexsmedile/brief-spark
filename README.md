@@ -12,6 +12,8 @@ Start with your notes, for example:
 
 A useful first question is “Which date should appear on the flyer?” If you need the document immediately, ask for a draft. The brief will preserve the unresolved date alongside the relevant deliverable.
 
+Choose where you want to revise the brief: Word, a shared document, or the chat itself. Markdown works well for passing it to another agent; a PDF is useful for review or printing. File creation depends on the host.
+
 The instructions are written in English. The conversation and the brief follow the language of your request, including any explicit language choice for the deliverable.
 
 [Behavioral checks](tests/universal-cases.md) · [MIT license](LICENSE)

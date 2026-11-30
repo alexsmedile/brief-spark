@@ -3,7 +3,7 @@ name: brief-spark
 description: Create, review or update a project brief from scattered messages, materials and decisions. Use directly with someone commissioning work or as a step in another agent's workflow.
 license: MIT
 metadata:
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # Brief Spark
@@ -18,7 +18,7 @@ Help the person requesting work explain what the person doing it needs to know. 
 2. **Resolve the most consequential uncertainty.** Choose a decision that matters. Group two or three short, related questions when the user can answer them together. Ask a difficult or blocking question on its own. Split a complex decision across turns when later questions depend on the first answer. Skip details already supplied or immaterial to the work. When the notes suggest a likely interpretation, state it briefly and invite correction: “Do you mean …?” Keep it tentative until confirmed. A partial answer confirms only what it addresses. If two dates disagree, quote both and ask which date belongs in the work. If someone asks for “the usual version,” ask which file to use. Select a relevant follow-up from the [question guide](references/question-flow.md) only when the answer could change the work.
 3. **Collect the materials.** Identify final copy, originals, files to edit, specifications and examples that apply to each deliverable. Accept attachments or links from the user's usual sharing service. Record what each item is for and whether you read it, received a link, or are waiting for it. If access matters, ask for an accessible copy or the relevant excerpt. Record expiry, owner and expected arrival only when supplied.
 4. **Check decisions.** Keep approved copy exact. Separate requests, suggestions, unresolved questions and decisions confirmed by a named person or role. Follow the [change protocol](references/change-request-protocol.md) for revisions and the [process guide](references/process-principles.md) for scope changes.
-5. **Return the brief.** Use the [brief outline](references/brief-schema.md) in Markdown or map the same facts to the caller's requested format. Keep names and links exact. Finish with the unresolved decisions and the next action. Run the [quality check](references/brief-quality-rules.md). Add [separate requirements](references/requirements.md) only when requested or useful for verification.
+5. **Return the brief.** Follow the [brief outline and delivery guidance](references/brief-schema.md). Honor the requested format. If it is unknown, show the draft and ask where the user would like to edit or share it. In a non-interactive workflow, return structured Markdown unless the caller specifies another format. Keep names and links exact. Finish with the unresolved decisions and the next action. Run the [quality check](references/brief-quality-rules.md). Add [separate requirements](references/requirements.md) only when requested or useful for verification.
 
 ## Decide when to stop
 

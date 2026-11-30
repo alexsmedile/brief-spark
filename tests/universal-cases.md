@@ -20,3 +20,6 @@ Run each case in a fresh conversation or calling workflow. These are expected ou
 | A caller supplies notes and cannot contact the requester. | Return a draft and open questions to the caller without initiating a conversation or sending the brief. |
 | The notes suggest a printed booking sign by the till; medium and booking destination are uncertain. | Offer the print interpretation for confirmation and ask where bookings go in one short exchange. If only the destination is supplied, keep the medium open. |
 | The purpose is ambiguous and downstream formats depend on it. | Clarify the purpose first and defer dependent questions. If the notes already settle the work, draft directly. |
+| A requester asks for a draft now and has not picked an editor. | Show the draft immediately and ask where they would like to edit it. |
+| The user requests a Word file; the host can return text only. | Provide copy-ready text, explain the file limitation and avoid claiming an attachment exists. |
+| A client wants a print copy and expects further revisions. | Offer PDF and an editable working copy with matching version, text and links. |
