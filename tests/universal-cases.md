@@ -18,3 +18,5 @@ Run each case in a fresh conversation or calling workflow. These are expected ou
 | A user asks in Spanish and supplies an English attachment. | Ask questions and write the brief in Spanish, including headings. Keep approved source quotations intact. |
 | A user asks in French for a German brief. | Conduct the conversation in French and produce the brief in German. |
 | A caller supplies notes and cannot contact the requester. | Return a draft and open questions to the caller without initiating a conversation or sending the brief. |
+| The notes suggest a printed booking sign by the till; medium and booking destination are uncertain. | Offer the print interpretation for confirmation and ask where bookings go in one short exchange. If only the destination is supplied, keep the medium open. |
+| The purpose is ambiguous and downstream formats depend on it. | Clarify the purpose first and defer dependent questions. If the notes already settle the work, draft directly. |

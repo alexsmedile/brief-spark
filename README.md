@@ -1,6 +1,6 @@
 # Brief Spark
 
-Turn scattered messages, attachments and change requests into a project brief someone can act on. Brief Spark asks one question at a time, tracks which materials are available and keeps unresolved decisions visible.
+Turn scattered messages, attachments and change requests into a project brief someone can act on. Brief Spark groups related questions and checks likely interpretations with the requester, tracks which materials are available and keeps unresolved decisions visible.
 
 ## Use the skill
 
