@@ -1,5 +1,7 @@
 # Brief outline
 
+Use this when: choosing the ordinary brief outline or requested working format, without a supplier-specific method.
+
 Use a short title, date, version and review status. Use a draft identifier for a new document and preserve the supplied version when revising one. Mark a missing date as pending. Name the people responsible for the work or its approval when known.
 
 Localize the following headings and labels into the requested output language.

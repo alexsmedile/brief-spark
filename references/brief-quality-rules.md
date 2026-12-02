@@ -1,5 +1,7 @@
 # Quality check
 
+Use this when: checking a brief before returning it, including a partial draft.
+
 Before returning a brief, check it against the supplied evidence.
 
 - Can the recipient tell what to make, for whom and for what purpose?

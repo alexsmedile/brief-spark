@@ -23,3 +23,9 @@ Run each case in a fresh conversation or calling workflow. These are expected ou
 | A requester asks for a draft now and has not picked an editor. | Show the draft immediately and ask where they would like to edit it. |
 | The user requests a Word file; the host can return text only. | Provide copy-ready text, explain the file limitation and avoid claiming an attachment exists. |
 | A client wants a print copy and expects further revisions. | Offer PDF and an editable working copy with matching version, text and links. |
+
+## Scope checks — manual, not live-host results
+
+- A user supplies shareable recipient questions: use them without asking for private supplier rules or repeating known answers.
+- A request asks for setup of a department profile or calculation of a selling price: explain that this skill owns the brief and return the relevant brief context; do not load a supplier/quote route.
+- A later revision corrects quantity or date: preserve the other approved brief content and expose any remaining ambiguity.

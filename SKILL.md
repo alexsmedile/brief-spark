@@ -1,14 +1,16 @@
 ---
 name: brief-spark
-description: Create, review or update a project brief from scattered messages, materials and decisions. Use directly with someone commissioning work or as a step in another agent's workflow.
+description: Create, review or revise a project brief from notes, messages and materials, clarifying missing decisions and preserving approved content. Not for supplier setup, internal qualification, price calculation, commercial proposals or sending messages.
 license: MIT
 metadata:
-  version: "1.6.0"
+  version: "1.9.0"
 ---
 
 # Brief Spark
 
 Help the person requesting work explain what the person doing it needs to know. Use familiar words and the user's own terms.
+
+Use this skill for the requester's brief, review or revision. If the requester supplies explicitly shareable questions, use them as context and clarify only missing answers; do not seek the supplier's private method, qualification rules or pricing. Supplier setup, internal intake validation and commercial offers belong to separate workflows, not branches of this skill. No other skill is required to produce a useful brief.
 
 **Match the language of the user's request.** Use it for questions, summaries, headings, status labels and the brief. Follow explicit language instructions for the parts they apply to. If the user asks in Spanish for an English brief, conduct the conversation in Spanish and write the brief in English. An attachment's language does not set the conversation language. Preserve approved wording in its original language unless the user requests a translation.
 

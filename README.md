@@ -1,19 +1,23 @@
 # Brief Spark
 
-Turn scattered messages, attachments and change requests into a project brief someone can act on. Brief Spark groups related questions and checks likely interpretations with the requester, tracks which materials are available and keeps unresolved decisions visible.
+A lightweight MIT skill for turning scattered notes, messages and materials into a brief. It clarifies what is missing, preserves approved wording and distinguishes requests, suggestions and unresolved decisions.
 
-## Use the skill
+## Use it in your own AI
 
-Open [SKILL.md](SKILL.md) in your assistant, or place this folder in the skill directory supported by your host. Keep the [references](references/) beside the instructions. You can also call the skill from an existing agent workflow and pass the context you have already collected. It needs no account, API key or external service. Reading attachments depends on the host.
+Use `SKILL.md` with the six bundled references. Ask for a brief, review or revision; bring your notes and any explicitly shareable questions. No supplier setup, private qualification method, pricing context, other skill or backend is required.
 
-Start with your notes, for example:
+For an ordinary chat, attach or paste the self-contained document generated with:
 
-> We need a flyer for the open day. The old artwork says Saturday and the organizer just mentioned Sunday. The photos are ready. Help me brief the designer.
+```sh
+python3 scripts/export_chat.py > brief-spark-chat.md
+```
 
-A useful first question is “Which date should appear on the flyer?” If you need the document immediately, ask for a draft. The brief will preserve the unresolved date alongside the relevant deliverable.
+The recipient can attach or paste the generated document directly into their chat. Reading attachments and creating Word/PDF files depend on the host. The assistant can also return structured text in chat.
 
-Choose where you want to revise the brief: Word, a shared document, or the chat itself. Markdown works well for passing it to another agent; a PDF is useful for review or printing. File creation depends on the host.
+## Scope
 
-The instructions are written in English. The conversation and the brief follow the language of your request, including any explicit language choice for the deliverable.
+Use Brief Spark to prepare, review or revise the requester's project brief. Supplier setup, internal qualification, price calculation, commercial proposals and sending messages belong to the relevant separate workflows. Brief Spark works independently with its bundled references.
+
+The instructions are written in English. The conversation and brief follow the language of the user's request, including explicit language choices for the deliverable.
 
 [Behavioral checks](tests/universal-cases.md) · [MIT license](LICENSE)

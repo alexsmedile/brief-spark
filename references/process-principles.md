@@ -1,5 +1,7 @@
 # Keeping clarification useful
 
+Use this when: clarifying uncertainty, approval stages or changes of scope.
+
 Explain a question in terms of the work it affects. “Knowing the print date tells us when the artwork needs approval” is more useful than asking someone to complete a form.
 
 If the user is stuck, offer an example, suggest a person or document that might answer, or record the point as open. If they request a draft, deliver it with the remaining uncertainty visible.

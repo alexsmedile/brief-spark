@@ -1,5 +1,7 @@
 # Optional requirements
 
+Use this when: the user requests separate requirements or verification criteria beyond the brief.
+
 Use a separate document for independently verifiable conditions, multiple dependent deliverables or an explicit request. For a simple job, keep acceptance criteria in the brief. Name the project and the brief version the requirements belong to. Keep stable identifiers through revisions.
 
 | Requirement | Priority | How to verify it | Confirmation status |
